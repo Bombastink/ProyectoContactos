@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/colors.xml : colores tomados del logotipo Puppy -->
+<resources>
+    <!-- Primary: turquesa del fondo del logotipo -->
+    <color name="colorPrimary">#66DDE3</color>
+    <!-- Dark Primary: tono más oscuro del mismo turquesa (barra de estado) -->
+    <color name="colorPrimaryDark">#1C9197</color>
+    <!-- Accent: rojo del collar, el techo de la casa y el plato -->
+    <color name="colorAccent">#E83B35</color>
+
+    <!-- Café oscuro del trazo del perro: texto sobre el turquesa (contraste 7.9:1) -->
+    <color name="textoMarca">#3C2F33</color>
+</resources>

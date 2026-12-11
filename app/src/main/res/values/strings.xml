@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Material Design</string>
+
+    <!-- Activity 1: Formulario de contacto -->
+    <string name="titulo_formulario">Formulario de contacto</string>
+    <string name="label_nombre">Nombre completo</string>
+    <string name="hint_nombre">Ingresa tu nombre completo</string>
+    <string name="label_fecha_nacimiento">Fecha de nacimiento</string>
+    <string name="hint_fecha_nacimiento">Selecciona tu fecha de nacimiento</string>
+    <string name="label_telefono">Teléfono</string>
+    <string name="hint_telefono">Ingresa tu número de teléfono</string>
+    <string name="label_email">Email</string>
+    <string name="hint_email">ejemplo@correo.com</string>
+    <string name="label_descripcion">Descripción del contacto</string>
+    <string name="hint_descripcion">Escribe una breve descripción</string>
+    <string name="btn_siguiente">Siguiente</string>
+
+    <!-- Activity 2: Confirmación de datos -->
+    <string name="titulo_confirmar">Confirmar datos</string>
+    <string name="btn_editar_datos">Editar datos</string>
+    <string name="sin_especificar">No especificado</string>
+</resources>
